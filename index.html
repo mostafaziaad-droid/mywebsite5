@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<!-- saved from url=(0051)file:///C:/Users/Asus/OneDrive/Desktop/z/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store - Premium Clothing</title>
+    <link rel="stylesheet" href="./Fashion Store - Premium Clothing_files/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>lamsa<span>bzaar</span></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="file:///C:/Users/Asus/OneDrive/Desktop/z/index.html#home">Home</a></li>
+                    <li><a href="file:///C:/Users/Asus/OneDrive/Desktop/z/index.html#women">Women</a></li>
+                    <li><a href="file:///C:/Users/Asus/OneDrive/Desktop/z/index.html#men">Men</a></li>
+                    <li><a href="file:///C:/Users/Asus/OneDrive/Desktop/z/index.html#kids">Kids</a></li>
+                    <li><a href="file:///C:/Users/Asus/OneDrive/Desktop/z/index.html#cart" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Style</h1>
+            <p>Shop the latest trends in fashion for the whole family</p>
+            <button class="cta-button">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <section class="category-nav">
+        <div class="container">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="casual">Casual</button>
+            <button class="category-btn" data-category="formal">Formal</button>
+            <button class="category-btn" data-category="street">Street</button>
+        </div>
+    </section>
+
+    <!-- Women Section -->
+    <section id="women" class="section">
+        <div class="container">
+            <h2 class="section-title">Women's Collection</h2>
+            <div class="products-grid">
+                <div class="product-card" data-category="casual">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=300&amp;h=400&amp;fit=crop" alt="Casual Dress">
+                    <div class="product-info">
+                        <h3>Summer Casual Dress</h3>
+                        <p class="price">$49.99</p>
+                        <p class="description">Light and breezy summer dress perfect for casual outings</p>
+                        <button class="add-to-cart" data-id="w1" data-name="Summer Casual Dress" data-price="49.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="formal">
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=300&amp;h=400&amp;fit=crop" alt="Formal Blazer">
+                    <div class="product-info">
+                        <h3>Elegant Blazer</h3>
+                        <p class="price">$89.99</p>
+                        <p class="description">Professional blazer for business meetings and formal events</p>
+                        <button class="add-to-cart" data-id="w2" data-name="Elegant Blazer" data-price="89.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="street">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&amp;h=400&amp;fit=crop" alt="Street Style">
+                    <div class="product-info">
+                        <h3>Street Style Hoodie</h3>
+                        <p class="price">$59.99</p>
+                        <p class="description">Trendy streetwear hoodie with modern design</p>
+                        <button class="add-to-cart" data-id="w3" data-name="Street Style Hoodie" data-price="59.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Men Section -->
+    <section id="men" class="section">
+        <div class="container">
+            <h2 class="section-title">Men's Collection</h2>
+            <div class="products-grid">
+                <div class="product-card" data-category="casual">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&amp;h=400&amp;fit=crop" alt="Casual Shirt">
+                    <div class="product-info">
+                        <h3>Casual Cotton Shirt</h3>
+                        <p class="price">$39.99</p>
+                        <p class="description">Comfortable cotton shirt for everyday wear</p>
+                        <button class="add-to-cart" data-id="m1" data-name="Casual Cotton Shirt" data-price="39.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="formal">
+                    <img src="https://images.unsplash.com/photo-1593032465175-481ac7f401f0?w=300&amp;h=400&amp;fit=crop" alt="Formal Suit">
+                    <div class="product-info">
+                        <h3>Classic Business Suit</h3>
+                        <p class="price">$199.99</p>
+                        <p class="description">Premium quality business suit for professional occasions</p>
+                        <button class="add-to-cart" data-id="m2" data-name="Classic Business Suit" data-price="199.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="street">
+                    <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=300&amp;h=400&amp;fit=crop" alt="Street Jacket">
+                    <div class="product-info">
+                        <h3>Urban Street Jacket</h3>
+                        <p class="price">$79.99</p>
+                        <p class="description">Stylish streetwear jacket for the modern man</p>
+                        <button class="add-to-cart" data-id="m3" data-name="Urban Street Jacket" data-price="79.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kids Section -->
+    <section id="kids" class="section">
+        <div class="container">
+            <h2 class="section-title">Kids Collection</h2>
+            <div class="products-grid">
+                <div class="product-card" data-category="casual">
+                    <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=300&amp;h=400&amp;fit=crop" alt="Kids T-Shirt">
+                    <div class="product-info">
+                        <h3>Fun Kids T-Shirt</h3>
+                        <p class="price">$19.99</p>
+                        <p class="description">Colorful and fun t-shirt for kids</p>
+                        <button class="add-to-cart" data-id="k1" data-name="Fun Kids T-Shirt" data-price="19.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="formal">
+                    <img src="https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=300&amp;h=400&amp;fit=crop" alt="Kids Formal">
+                    <div class="product-info">
+                        <h3>Smart Kids Outfit</h3>
+                        <p class="price">$34.99</p>
+                        <p class="description">Adorable formal outfit for special occasions</p>
+                        <button class="add-to-cart" data-id="k2" data-name="Smart Kids Outfit" data-price="34.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="street">
+                    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=300&amp;h=400&amp;fit=crop" alt="Kids Hoodie">
+                    <div class="product-info">
+                        <h3>Cool Kids Hoodie</h3>
+                        <p class="price">$29.99</p>
+                        <p class="description">Trendy hoodie for the cool kids</p>
+                        <button class="add-to-cart" data-id="k3" data-name="Cool Kids Hoodie" data-price="29.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0.00</span></strong>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Your trusted destination for quality fashion for the whole family.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: ziaadmostafa281@gmail.com</p>
+                    <p>Phone: (01016531916)</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="file:///C:/Users/Asus/OneDrive/Desktop/z/index.html#"><i class="fab fa-facebook"></i></a>
+                        <a href="file:///C:/Users/Asus/OneDrive/Desktop/z/index.html#"><i class="fab fa-instagram"></i></a>
+                        <a href="file:///C:/Users/Asus/OneDrive/Desktop/z/index.html#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 FashionStore. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./Fashion Store - Premium Clothing_files/script.js"></script>
+
+
+</body></html>
